@@ -1,0 +1,49 @@
+package lab;
+import javafx.application.Application;
+import javafx.stage.*;
+import javafx.scene.*;
+import javafx.scene.canvas.*;
+import javafx.scene.control.*;
+import javafx.scene.layout.*;
+import javafx.scene.paint.Color;
+import javafx.geometry.Insets;
+import javafx.scene.input.MouseButton;
+import javafx.concurrent.Task;
+import javafx.scene.chart.*;
+import java.util.*;
+import java.io.*;
+import static lab.ClipEngine.*;
+public class Main extends Application {
+ private final Canvas canvas=new Canvas(850,600);
+ private final Label status=new Label(), legend=new Label("Синий — окно; серый — исходные; зелёный — видимые части. ЛКМ: окно или ближайший отрезок; ПКМ: панорама; колесо: масштаб; Shift+колесо: размер окна.");
+ private final ComboBox<String> mode=new ComboBox<>();
+ private final TextArea input=new TextArea("5\n-12 -4 12 6\n-8 8 8 8\n-10 0 10 0\n0 -10 0 10\n-3 -2 2 3\n-5 -4 5 4");
+ private final TextArea poly=new TextArea("5\n-5 -3\n2 -5\n6 0\n2 5\n-5 3");
+ private record Indexed(List<S> segments,QuadTree tree){}
+ private List<S> data=new ArrayList<>(); private R window=new R(-5,-4,5,4); private List<P> polygon=List.of(); private QuadTree index;
+ private double scale=32, ox=0,oy=0,lastX,lastY;private int selected=-1;private boolean pan,dragWindow;
+ private boolean polygonMode(){return mode.getSelectionModel().getSelectedIndex()==1;}
+ private R queryBox(){return polygonMode()?bounds(polygon):window;}
+ private P world(double x,double y){return new P((x-canvas.getWidth()/2-ox)/scale,(canvas.getHeight()/2+oy-y)/scale);}
+ private double sx(double x){return canvas.getWidth()/2+ox+x*scale;}
+ private double sy(double y){return canvas.getHeight()/2+oy-y*scale;}
+ private void line(GraphicsContext g,S s){if(s.a().equals(s.b()))g.fillOval(sx(s.a().x())-2,sy(s.a().y())-2,4,4);else g.strokeLine(sx(s.a().x()),sy(s.a().y()),sx(s.b().x()),sy(s.b().y()));}
+ private void outline(GraphicsContext g,List<P> v){for(int i=0;i<v.size();i++)line(g,new S(v.get(i),v.get((i+1)%v.size())));}
+ private void paint(){if(polygon.isEmpty())return;long start=System.nanoTime();GraphicsContext g=canvas.getGraphicsContext2D();double w=canvas.getWidth(),h=canvas.getHeight();g.setFill(Color.WHITE);g.fillRect(0,0,w,h);P lo=world(0,h),hi=world(w,0);R view=new R(lo.x(),lo.y(),hi.x(),hi.y());double step=Math.pow(10,Math.floor(Math.log10(65/scale)));while(step*scale<35)step*=2;g.setLineWidth(1);g.setStroke(Color.web("#e4e8ee"));g.setFill(Color.GRAY);for(double x=Math.ceil(lo.x()/step)*step;x<=hi.x();x+=step){g.strokeLine(sx(x),0,sx(x),h);g.fillText(String.format(Locale.US,"%.3g",x),sx(x)+3,Math.max(12,Math.min(h-3,sy(0)+14)));}for(double y=Math.ceil(lo.y()/step)*step;y<=hi.y();y+=step){g.strokeLine(0,sy(y),w,sy(y));g.fillText(String.format(Locale.US,"%.3g",y),Math.max(2,Math.min(w-50,sx(0)+5)),sy(y)-3);}g.setStroke(Color.DARKGRAY);g.strokeLine(sx(0),0,sx(0),h);g.strokeLine(0,sy(0),w,sy(0));g.setFill(Color.DARKGRAY);g.fillText("X",w-15,Math.max(12,Math.min(h-3,sy(0)-5)));g.fillText("Y",Math.max(2,Math.min(w-20,sx(0)+5)),14);
+ g.setStroke(Color.LIGHTGRAY);g.setFill(Color.LIGHTGRAY);g.setLineWidth(1);if(index==null){for(S s:data)line(g,s);}else{ // only the neighborhood of the moving window, to bound drawing work
+ index.query(queryBox(),s->line(g,s));}
+ g.setStroke(Color.web("#2563eb"));g.setLineWidth(2);outline(g,polygonMode()?polygon:window.vertices());g.setStroke(Color.web("#15803d"));g.setFill(Color.web("#15803d"));g.setLineWidth(2.5);int[] hits={0};R box=queryBox();java.util.function.Consumer<S> clip=s->{if(!s.bounds().intersects(box))return;S c=polygonMode()?cyrus(s,polygon):liang(s,window);if(c!=null){hits[0]++;line(g,c);}};if(index==null)data.forEach(clip);else index.query(box,clip);status.setText(String.format(Locale.US,"Отрезков: %,d | видимых: %,d | подготовка кадра CPU: %.2f мс%s",data.size(),hits[0],(System.nanoTime()-start)/1e6,index==null?"":" | Quadtree"));}
+ private double read(Scanner s){double v=s.nextDouble();if(!Double.isFinite(v)||Math.abs(v)>1e8)throw new IllegalArgumentException("Координаты вне диапазона");return v;}
+ private void load(){try(Scanner s=new Scanner(input.getText()).useLocale(Locale.US);Scanner p=new Scanner(poly.getText()).useLocale(Locale.US)){int n=s.nextInt();if(n<0||n>500000)throw new IllegalArgumentException("Число отрезков 0..500000");List<S> a=new ArrayList<>();for(int i=0;i<n;i++)a.add(new S(new P(read(s),read(s)),new P(read(s),read(s))));R r=new R(read(s),read(s),read(s),read(s));int k=p.nextInt();if(k<3||k>100)throw new IllegalArgumentException("3..100 вершин");List<P> v=new ArrayList<>();for(int i=0;i<k;i++)v.add(new P(read(p),read(p)));v=convex(v);if(s.hasNext()||p.hasNext())throw new IllegalArgumentException("Лишние данные");data=a;window=r;polygon=v;index=null;scale=32;ox=oy=0;paint();}catch(Exception e){status.setText("Ошибка ввода: "+e);}}
+ private void moveWindow(double dx,double dy){window=window.move(dx,dy);polygon=polygon.stream().map(p->p.add(dx,dy)).toList();}
+ private void resizeWindow(double factor){R r=queryBox();double x=(r.x0()+r.x1())/2,y=(r.y0()+r.y1())/2;if(polygonMode())polygon=polygon.stream().map(p->new P(x+(p.x()-x)*factor,y+(p.y()-y)*factor)).toList();else window=new R(x+(r.x0()-x)*factor,y+(r.y0()-y)*factor,x+(r.x1()-x)*factor,y+(r.y1()-y)*factor);}
+ private double distance(P p,S s){double dx=s.b().x()-s.a().x(),dy=s.b().y()-s.a().y(),d=dx*dx+dy*dy,t=d==0?0:Math.max(0,Math.min(1,((p.x()-s.a().x())*dx+(p.y()-s.a().y())*dy)/d));P q=s.at(t);return Math.hypot(p.x()-q.x(),p.y()-q.y());}
+ @Override public void start(Stage stage){mode.getItems().addAll("Лианг–Барски","Сайрус–Бек");mode.getSelectionModel().select(0);mode.setOnAction(e->paint());Button apply=new Button("Применить данные"),file=new Button("Открыть TXT"),large=new Button("500 000 отрезков");apply.setOnAction(e->load());file.setOnAction(e->{FileChooser fc=new FileChooser();File f=fc.showOpenDialog(stage);if(f!=null)try{input.setText(java.nio.file.Files.readString(f.toPath()));load();}catch(IOException ex){status.setText(ex.toString());}});large.setOnAction(e->{large.setDisable(true);status.setText("Построение дерева…");Task<Indexed> t=new Task<>(){protected Indexed call(){List<S> a=Benchmark.data(500000);return new Indexed(a,new QuadTree(a,Benchmark.WORLD,7));}}; // data used by the index; editing individual segments disabled in large mode
+ t.setOnSucceeded(ev->{index=t.getValue().tree();data=t.getValue().segments();window=new R(-90,-80,90,80);polygon=convex(List.of(new P(-90,-80),new P(90,-80),new P(100,50),new P(0,100),new P(-90,50)));scale=2.5;ox=oy=0;large.setDisable(false);paint();});t.setOnFailed(ev->{large.setDisable(false);status.setText(t.getException().toString());});Thread th=new Thread(t);th.setDaemon(true);th.start();});
+ canvas.setOnMousePressed(e->{lastX=e.getX();lastY=e.getY();pan=e.getButton()==MouseButton.SECONDARY;selected=-1;dragWindow=!pan;P p=world(lastX,lastY);if(!pan&&index==null&&!queryBox().intersects(new R(p.x(),p.y(),p.x(),p.y()))){double best=9/scale;for(int i=0;i<data.size();i++){double d=distance(p,data.get(i));if(d<best){best=d;selected=i;}}if(selected>=0)dragWindow=false;}});
+ canvas.setOnMouseDragged(e->{double dx=e.getX()-lastX,dy=e.getY()-lastY;lastX=e.getX();lastY=e.getY();if(pan){ox+=dx;oy+=dy;}else if(dragWindow)moveWindow(dx/scale,-dy/scale);else if(selected>=0)data.set(selected,data.get(selected).move(dx/scale,-dy/scale));paint();});
+ canvas.setOnScroll(e->{double f=Math.pow(1.12,e.getDeltaY()/40);if(e.isShiftDown())resizeWindow(f);else if(e.isControlDown()&&selected>=0&&index==null){S s=data.get(selected);P c=s.at(.5);data.set(selected,new S(new P(c.x()+(s.a().x()-c.x())*f,c.y()+(s.a().y()-c.y())*f),new P(c.x()+(s.b().x()-c.x())*f,c.y()+(s.b().y()-c.y())*f)));}else scale=Math.max(.08,Math.min(300,scale*f));paint();});
+ StackPane holder=new StackPane(canvas);holder.setMinSize(0,0);canvas.widthProperty().bind(holder.widthProperty());canvas.heightProperty().bind(holder.heightProperty());canvas.widthProperty().addListener((o,a,b)->paint());canvas.heightProperty().addListener((o,a,b)->paint());input.setPrefRowCount(7);poly.setPrefRowCount(7);legend.setWrapText(true);VBox left=new VBox(7,new Label("Отрезки и прямоугольное окно"),input,new Label("Выпуклое окно: n, затем x y"),poly,apply,file,large,new Label("Ctrl+колесо: размер выбранного отрезка"));left.setPrefWidth(270);VBox right=new VBox(8,mode,legend,holder,status);VBox.setVgrow(holder,Priority.ALWAYS);HBox drawing=new HBox(12,left,right);HBox.setHgrow(right,Priority.ALWAYS);drawing.setPadding(new Insets(10));
+ NumberAxis xx=new NumberAxis(),yy=new NumberAxis();xx.setLabel("Глубина дерева");yy.setLabel("мс на запрос");LineChart<Number,Number> chart=new LineChart<>(xx,yy);chart.setAnimated(false);Button run=new Button("Измерить производительность");Label benchStatus=new Label("30 окон, медиана 7 повторов, без Canvas.");run.setOnAction(e->{run.setDisable(true);Task<List<Benchmark.Row>> t=new Task<>(){protected List<Benchmark.Row> call(){return Benchmark.run();}};t.setOnSucceeded(ev->{chart.getData().clear();for(int n:new int[]{50000,200000,500000}){XYChart.Series<Number,Number> series=new XYChart.Series<>();series.setName(""+n);for(var r:t.getValue())if(r.n()==n)series.getData().add(new XYChart.Data<>(r.depth(),r.ms()));chart.getData().add(series);}run.setDisable(false);});t.setOnFailed(ev->{benchStatus.setText(t.getException().toString());run.setDisable(false);});Thread th=new Thread(t);th.setDaemon(true);th.start();});VBox perf=new VBox(8,run,benchStatus,chart);VBox.setVgrow(chart,Priority.ALWAYS);perf.setPadding(new Insets(10));Tab a=new Tab("Отсечение",drawing),b=new Tab("Бенчмарк",perf);a.setClosable(false);b.setClosable(false);stage.setScene(new Scene(new TabPane(a,b),1150,720));stage.setTitle("ЛР 5 — отсечение, вариант 14");stage.show();load();}
+ public static void main(String[] args){launch(args);}
+}

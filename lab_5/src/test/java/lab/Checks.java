@@ -1,0 +1,6 @@
+package lab;
+import java.util.*;import static lab.ClipEngine.*;
+public class Checks{
+ static void eq(S a,S b){if(a==null||b==null){if(a!=b)throw new AssertionError();return;}if(Math.hypot(a.a().x()-b.a().x(),a.a().y()-b.a().y())>1e-7||Math.hypot(a.b().x()-b.b().x(),a.b().y()-b.b().y())>1e-7)throw new AssertionError();}
+ public static void main(String[] args){R r=new R(0,0,5,5);eq(liang(new S(new P(-5,2),new P(10,2)),r),new S(new P(0,2),new P(5,2)));eq(liang(new S(new P(-1,0),new P(0,0)),r),new S(new P(0,0),new P(0,0)));eq(liang(new S(new P(-1,1),new P(-1,5)),r),null);eq(liang(new S(new P(2,2),new P(2,2)),r),new S(new P(2,2),new P(2,2)));Random rand=new Random(14);List<P> v=convex(r.vertices());for(int i=0;i<100000;i++){S s=new S(new P(rand.nextInt(21)-10,rand.nextInt(21)-10),new P(rand.nextInt(21)-10,rand.nextInt(21)-10));eq(liang(s,r),cyrus(s,v));}List<S> a=Benchmark.data(500000);QuadTree tree=new QuadTree(a,Benchmark.WORLD,7);for(int i=0;i<20;i++){R w=new R(-900+i*80,-50,-700+i*80,150);Set<S> actual=new HashSet<>(),expected=new HashSet<>();tree.query(w,s->{if(liang(s,w)!=null)actual.add(s);});for(S s:a)if(liang(s,w)!=null)expected.add(s);if(!actual.equals(expected))throw new AssertionError();}System.out.println("OK: 100000 cross-checks, 4 explicit cases, 20 queries on 500000 segments");}
+}
