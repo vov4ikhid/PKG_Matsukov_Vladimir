@@ -1,0 +1,1101 @@
+file	format	width	height	bits	compression	status	error
+001_truncated_header.bmp	BMP	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 0 + 26
+002_truncated_header.gif	—	0	0	0	—	Файл повреждён	Неизвестная сигнатура: возможно, подменено расширение
+003_truncated_header.jpg	JPEG	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 4 + 1
+004_truncated_header.pcx	PCX	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 0 + 128
+005_truncated_header.png	—	0	0	0	—	Файл повреждён	Неизвестная сигнатура: возможно, подменено расширение
+006_truncated_header.tif	TIFF	0	0	0	—	Файл повреждён	TIFF: выход за границы блока
+007_invalid_structure.bmp	BMP	0	27	24	—	Файл повреждён	BMP: неверный заголовок
+008_invalid_structure.gif	GIF	0	27	4	LZW	Файл повреждён	Неверные размеры изображения
+009_invalid_structure.jpg	JPEG	0	0	0	—	Файл повреждён	JPEG: отсутствует SOF или SOS
+010_invalid_structure.pcx	PCX	-999	27	24	—	Файл повреждён	PCX: неверная длина строки
+011_invalid_structure.png	PNG	0	27	24	Deflate	Файл повреждён	Неверные размеры изображения
+012_invalid_structure.tif	TIFF	0	0	0	—	Файл повреждён	TIFF: неверная сигнатура
+013_truncated_header.bmp	BMP	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 0 + 26
+014_truncated_header.gif	—	0	0	0	—	Файл повреждён	Неизвестная сигнатура: возможно, подменено расширение
+015_truncated_header.jpg	JPEG	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 4 + 1
+016_truncated_header.pcx	PCX	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 0 + 128
+017_truncated_header.png	—	0	0	0	—	Файл повреждён	Неизвестная сигнатура: возможно, подменено расширение
+018_truncated_header.tif	TIFF	0	0	0	—	Файл повреждён	TIFF: выход за границы блока
+019_invalid_structure.bmp	BMP	0	33	8	—	Файл повреждён	BMP: неверный заголовок
+020_invalid_structure.gif	GIF	0	33	4	LZW	Файл повреждён	Неверные размеры изображения
+021_invalid_structure.jpg	JPEG	0	0	0	—	Файл повреждён	JPEG: отсутствует SOF или SOS
+022_invalid_structure.pcx	PCX	-999	33	8	—	Файл повреждён	PCX: неверная длина строки
+023_invalid_structure.png	PNG	0	33	4	Deflate	Файл повреждён	Неверные размеры изображения
+024_invalid_structure.tif	TIFF	0	0	0	—	Файл повреждён	TIFF: неверная сигнатура
+025_truncated_header.bmp	BMP	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 0 + 26
+026_truncated_header.gif	—	0	0	0	—	Файл повреждён	Неизвестная сигнатура: возможно, подменено расширение
+027_truncated_header.jpg	JPEG	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 4 + 1
+028_truncated_header.pcx	PCX	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 0 + 128
+029_truncated_header.png	—	0	0	0	—	Файл повреждён	Неизвестная сигнатура: возможно, подменено расширение
+030_truncated_header.tif	TIFF	0	0	0	—	Файл повреждён	TIFF: выход за границы блока
+031_invalid_structure.bmp	BMP	0	39	24	—	Файл повреждён	BMP: неверный заголовок
+032_invalid_structure.gif	GIF	0	39	4	LZW	Файл повреждён	Неверные размеры изображения
+033_invalid_structure.jpg	JPEG	0	0	0	—	Файл повреждён	JPEG: отсутствует SOF или SOS
+034_invalid_structure.pcx	PCX	-999	39	24	—	Файл повреждён	PCX: неверная длина строки
+035_invalid_structure.png	PNG	0	39	24	Deflate	Файл повреждён	Неверные размеры изображения
+036_invalid_structure.tif	TIFF	0	0	0	—	Файл повреждён	TIFF: неверная сигнатура
+037_truncated_header.bmp	BMP	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 0 + 26
+038_truncated_header.gif	—	0	0	0	—	Файл повреждён	Неизвестная сигнатура: возможно, подменено расширение
+039_truncated_header.jpg	JPEG	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 4 + 1
+040_truncated_header.pcx	PCX	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 0 + 128
+041_truncated_header.png	—	0	0	0	—	Файл повреждён	Неизвестная сигнатура: возможно, подменено расширение
+042_truncated_header.tif	TIFF	0	0	0	—	Файл повреждён	TIFF: выход за границы блока
+043_invalid_structure.bmp	BMP	0	45	24	—	Файл повреждён	BMP: неверный заголовок
+044_invalid_structure.gif	GIF	0	45	4	LZW	Файл повреждён	Неверные размеры изображения
+045_invalid_structure.jpg	JPEG	0	0	0	—	Файл повреждён	JPEG: отсутствует SOF или SOS
+046_invalid_structure.pcx	PCX	-999	45	24	—	Файл повреждён	PCX: неверная длина строки
+047_invalid_structure.png	PNG	0	45	24	Deflate	Файл повреждён	Неверные размеры изображения
+048_invalid_structure.tif	TIFF	0	0	0	—	Файл повреждён	TIFF: неверная сигнатура
+049_truncated_header.bmp	BMP	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 0 + 26
+050_truncated_header.gif	—	0	0	0	—	Файл повреждён	Неизвестная сигнатура: возможно, подменено расширение
+051_truncated_header.jpg	JPEG	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 4 + 1
+052_truncated_header.pcx	PCX	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 0 + 128
+053_truncated_header.png	—	0	0	0	—	Файл повреждён	Неизвестная сигнатура: возможно, подменено расширение
+054_truncated_header.tif	TIFF	0	0	0	—	Файл повреждён	TIFF: выход за границы блока
+055_invalid_structure.bmp	BMP	0	51	8	—	Файл повреждён	BMP: неверный заголовок
+056_invalid_structure.gif	GIF	0	51	4	LZW	Файл повреждён	Неверные размеры изображения
+057_invalid_structure.jpg	JPEG	0	0	0	—	Файл повреждён	JPEG: отсутствует SOF или SOS
+058_invalid_structure.pcx	PCX	-999	51	8	—	Файл повреждён	PCX: неверная длина строки
+059_invalid_structure.png	PNG	0	51	4	Deflate	Файл повреждён	Неверные размеры изображения
+060_invalid_structure.tif	TIFF	0	0	0	—	Файл повреждён	TIFF: неверная сигнатура
+061_truncated_header.bmp	BMP	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 0 + 26
+062_truncated_header.gif	—	0	0	0	—	Файл повреждён	Неизвестная сигнатура: возможно, подменено расширение
+063_truncated_header.jpg	JPEG	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 4 + 1
+064_truncated_header.pcx	PCX	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 0 + 128
+065_truncated_header.png	—	0	0	0	—	Файл повреждён	Неизвестная сигнатура: возможно, подменено расширение
+066_truncated_header.tif	TIFF	0	0	0	—	Файл повреждён	TIFF: выход за границы блока
+067_invalid_structure.bmp	BMP	0	57	24	—	Файл повреждён	BMP: неверный заголовок
+068_invalid_structure.gif	GIF	0	57	4	LZW	Файл повреждён	Неверные размеры изображения
+069_invalid_structure.jpg	JPEG	0	0	0	—	Файл повреждён	JPEG: отсутствует SOF или SOS
+070_invalid_structure.pcx	PCX	-999	57	24	—	Файл повреждён	PCX: неверная длина строки
+071_invalid_structure.png	PNG	0	57	24	Deflate	Файл повреждён	Неверные размеры изображения
+072_invalid_structure.tif	TIFF	0	0	0	—	Файл повреждён	TIFF: неверная сигнатура
+073_truncated_header.bmp	BMP	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 0 + 26
+074_truncated_header.gif	—	0	0	0	—	Файл повреждён	Неизвестная сигнатура: возможно, подменено расширение
+075_truncated_header.jpg	JPEG	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 4 + 1
+076_truncated_header.pcx	PCX	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 0 + 128
+077_truncated_header.png	—	0	0	0	—	Файл повреждён	Неизвестная сигнатура: возможно, подменено расширение
+078_truncated_header.tif	TIFF	0	0	0	—	Файл повреждён	TIFF: выход за границы блока
+079_invalid_structure.bmp	BMP	0	24	24	—	Файл повреждён	BMP: неверный заголовок
+080_invalid_structure.gif	GIF	0	24	4	LZW	Файл повреждён	Неверные размеры изображения
+081_invalid_structure.jpg	JPEG	0	0	0	—	Файл повреждён	JPEG: отсутствует SOF или SOS
+082_invalid_structure.pcx	PCX	-999	24	24	—	Файл повреждён	PCX: неверная длина строки
+083_invalid_structure.png	PNG	0	24	24	Deflate	Файл повреждён	Неверные размеры изображения
+084_invalid_structure.tif	TIFF	0	0	0	—	Файл повреждён	TIFF: неверная сигнатура
+085_truncated_header.bmp	BMP	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 0 + 26
+086_truncated_header.gif	—	0	0	0	—	Файл повреждён	Неизвестная сигнатура: возможно, подменено расширение
+087_truncated_header.jpg	JPEG	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 4 + 1
+088_truncated_header.pcx	PCX	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 0 + 128
+089_truncated_header.png	—	0	0	0	—	Файл повреждён	Неизвестная сигнатура: возможно, подменено расширение
+090_truncated_header.tif	TIFF	0	0	0	—	Файл повреждён	TIFF: выход за границы блока
+091_invalid_structure.bmp	BMP	0	30	8	—	Файл повреждён	BMP: неверный заголовок
+092_invalid_structure.gif	GIF	0	30	4	LZW	Файл повреждён	Неверные размеры изображения
+093_invalid_structure.jpg	JPEG	0	0	0	—	Файл повреждён	JPEG: отсутствует SOF или SOS
+094_invalid_structure.pcx	PCX	-999	30	8	—	Файл повреждён	PCX: неверная длина строки
+095_invalid_structure.png	PNG	0	30	4	Deflate	Файл повреждён	Неверные размеры изображения
+096_invalid_structure.tif	TIFF	0	0	0	—	Файл повреждён	TIFF: неверная сигнатура
+097_truncated_header.bmp	BMP	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 0 + 26
+098_truncated_header.gif	—	0	0	0	—	Файл повреждён	Неизвестная сигнатура: возможно, подменено расширение
+099_truncated_header.jpg	JPEG	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 4 + 1
+100_truncated_header.pcx	PCX	0	0	0	—	Файл повреждён	Смещение или длина за границами файла: 0 + 128
+bmp_000005.bmp	BMP	32	24	8	BI_RGB	OK	
+bmp_000011.bmp	BMP	35	27	24	BI_RGB	OK	
+bmp_000017.bmp	BMP	38	30	24	BI_RGB	OK	
+bmp_000023.bmp	BMP	41	33	8	BI_RGB	OK	
+bmp_000029.bmp	BMP	44	36	24	BI_RGB	OK	
+bmp_000035.bmp	BMP	47	39	24	BI_RGB	OK	
+bmp_000041.bmp	BMP	50	42	8	BI_RGB	OK	
+bmp_000047.bmp	BMP	53	45	24	BI_RGB	OK	
+bmp_000053.bmp	BMP	56	48	24	BI_RGB	OK	
+bmp_000059.bmp	BMP	59	51	8	BI_RGB	OK	
+bmp_000065.bmp	BMP	62	54	24	BI_RGB	OK	
+bmp_000071.bmp	BMP	65	57	24	BI_RGB	OK	
+bmp_000077.bmp	BMP	68	60	8	BI_RGB	OK	
+bmp_000083.bmp	BMP	71	24	24	BI_RGB	OK	
+bmp_000089.bmp	BMP	74	27	24	BI_RGB	OK	
+bmp_000095.bmp	BMP	77	30	8	BI_RGB	OK	
+bmp_000101.bmp	BMP	80	33	24	BI_RGB	OK	
+bmp_000107.bmp	BMP	32	36	24	BI_RGB	OK	
+bmp_000113.bmp	BMP	35	39	8	BI_RGB	OK	
+bmp_000119.bmp	BMP	38	42	24	BI_RGB	OK	
+bmp_000125.bmp	BMP	41	45	24	BI_RGB	OK	
+bmp_000131.bmp	BMP	44	48	8	BI_RGB	OK	
+bmp_000137.bmp	BMP	47	51	24	BI_RGB	OK	
+bmp_000143.bmp	BMP	50	54	24	BI_RGB	OK	
+bmp_000149.bmp	BMP	53	57	8	BI_RGB	OK	
+bmp_000155.bmp	BMP	56	60	24	BI_RGB	OK	
+bmp_000161.bmp	BMP	59	24	24	BI_RGB	OK	
+bmp_000167.bmp	BMP	62	27	8	BI_RGB	OK	
+bmp_000173.bmp	BMP	65	30	24	BI_RGB	OK	
+bmp_000179.bmp	BMP	68	33	24	BI_RGB	OK	
+bmp_000185.bmp	BMP	71	36	8	BI_RGB	OK	
+bmp_000191.bmp	BMP	74	39	24	BI_RGB	OK	
+bmp_000197.bmp	BMP	77	42	24	BI_RGB	OK	
+bmp_000203.bmp	BMP	80	45	8	BI_RGB	OK	
+bmp_000209.bmp	BMP	32	48	24	BI_RGB	OK	
+bmp_000215.bmp	BMP	35	51	24	BI_RGB	OK	
+bmp_000221.bmp	BMP	38	54	8	BI_RGB	OK	
+bmp_000227.bmp	BMP	41	57	24	BI_RGB	OK	
+bmp_000233.bmp	BMP	44	60	24	BI_RGB	OK	
+bmp_000239.bmp	BMP	47	24	8	BI_RGB	OK	
+bmp_000245.bmp	BMP	50	27	24	BI_RGB	OK	
+bmp_000251.bmp	BMP	53	30	24	BI_RGB	OK	
+bmp_000257.bmp	BMP	56	33	8	BI_RGB	OK	
+bmp_000263.bmp	BMP	59	36	24	BI_RGB	OK	
+bmp_000269.bmp	BMP	62	39	24	BI_RGB	OK	
+bmp_000275.bmp	BMP	65	42	8	BI_RGB	OK	
+bmp_000281.bmp	BMP	68	45	24	BI_RGB	OK	
+bmp_000287.bmp	BMP	71	48	24	BI_RGB	OK	
+bmp_000293.bmp	BMP	74	51	8	BI_RGB	OK	
+bmp_000299.bmp	BMP	77	54	24	BI_RGB	OK	
+bmp_000305.bmp	BMP	80	57	24	BI_RGB	OK	
+bmp_000311.bmp	BMP	32	60	8	BI_RGB	OK	
+bmp_000317.bmp	BMP	35	24	24	BI_RGB	OK	
+bmp_000323.bmp	BMP	38	27	24	BI_RGB	OK	
+bmp_000329.bmp	BMP	41	30	8	BI_RGB	OK	
+bmp_000335.bmp	BMP	44	33	24	BI_RGB	OK	
+bmp_000341.bmp	BMP	47	36	24	BI_RGB	OK	
+bmp_000347.bmp	BMP	50	39	8	BI_RGB	OK	
+bmp_000353.bmp	BMP	53	42	24	BI_RGB	OK	
+bmp_000359.bmp	BMP	56	45	24	BI_RGB	OK	
+bmp_000365.bmp	BMP	59	48	8	BI_RGB	OK	
+bmp_000371.bmp	BMP	62	51	24	BI_RGB	OK	
+bmp_000377.bmp	BMP	65	54	24	BI_RGB	OK	
+bmp_000383.bmp	BMP	68	57	8	BI_RGB	OK	
+bmp_000389.bmp	BMP	71	60	24	BI_RGB	OK	
+bmp_000395.bmp	BMP	74	24	24	BI_RGB	OK	
+bmp_000401.bmp	BMP	77	27	8	BI_RGB	OK	
+bmp_000407.bmp	BMP	80	30	24	BI_RGB	OK	
+bmp_000413.bmp	BMP	32	33	24	BI_RGB	OK	
+bmp_000419.bmp	BMP	35	36	8	BI_RGB	OK	
+bmp_000425.bmp	BMP	38	39	24	BI_RGB	OK	
+bmp_000431.bmp	BMP	41	42	24	BI_RGB	OK	
+bmp_000437.bmp	BMP	44	45	8	BI_RGB	OK	
+bmp_000443.bmp	BMP	47	48	24	BI_RGB	OK	
+bmp_000449.bmp	BMP	50	51	24	BI_RGB	OK	
+bmp_000455.bmp	BMP	53	54	8	BI_RGB	OK	
+bmp_000461.bmp	BMP	56	57	24	BI_RGB	OK	
+bmp_000467.bmp	BMP	59	60	24	BI_RGB	OK	
+bmp_000473.bmp	BMP	62	24	8	BI_RGB	OK	
+bmp_000479.bmp	BMP	65	27	24	BI_RGB	OK	
+bmp_000485.bmp	BMP	68	30	24	BI_RGB	OK	
+bmp_000491.bmp	BMP	71	33	8	BI_RGB	OK	
+bmp_000497.bmp	BMP	74	36	24	BI_RGB	OK	
+bmp_000503.bmp	BMP	77	39	24	BI_RGB	OK	
+bmp_000509.bmp	BMP	80	42	8	BI_RGB	OK	
+bmp_000515.bmp	BMP	32	45	24	BI_RGB	OK	
+bmp_000521.bmp	BMP	35	48	24	BI_RGB	OK	
+bmp_000527.bmp	BMP	38	51	8	BI_RGB	OK	
+bmp_000533.bmp	BMP	41	54	24	BI_RGB	OK	
+bmp_000539.bmp	BMP	44	57	24	BI_RGB	OK	
+bmp_000545.bmp	BMP	47	60	8	BI_RGB	OK	
+bmp_000551.bmp	BMP	50	24	24	BI_RGB	OK	
+bmp_000557.bmp	BMP	53	27	24	BI_RGB	OK	
+bmp_000563.bmp	BMP	56	30	8	BI_RGB	OK	
+bmp_000569.bmp	BMP	59	33	24	BI_RGB	OK	
+bmp_000575.bmp	BMP	62	36	24	BI_RGB	OK	
+bmp_000581.bmp	BMP	65	39	8	BI_RGB	OK	
+bmp_000587.bmp	BMP	68	42	24	BI_RGB	OK	
+bmp_000593.bmp	BMP	71	45	24	BI_RGB	OK	
+bmp_000599.bmp	BMP	74	48	8	BI_RGB	OK	
+bmp_000605.bmp	BMP	32	24	8	BI_RGB	OK	
+bmp_000611.bmp	BMP	35	27	24	BI_RGB	OK	
+bmp_000617.bmp	BMP	38	30	24	BI_RGB	OK	
+bmp_000623.bmp	BMP	41	33	8	BI_RGB	OK	
+bmp_000629.bmp	BMP	44	36	24	BI_RGB	OK	
+bmp_000635.bmp	BMP	47	39	24	BI_RGB	OK	
+bmp_000641.bmp	BMP	50	42	8	BI_RGB	OK	
+bmp_000647.bmp	BMP	53	45	24	BI_RGB	OK	
+bmp_000653.bmp	BMP	56	48	24	BI_RGB	OK	
+bmp_000659.bmp	BMP	59	51	8	BI_RGB	OK	
+bmp_000665.bmp	BMP	62	54	24	BI_RGB	OK	
+bmp_000671.bmp	BMP	65	57	24	BI_RGB	OK	
+bmp_000677.bmp	BMP	68	60	8	BI_RGB	OK	
+bmp_000683.bmp	BMP	71	24	24	BI_RGB	OK	
+bmp_000689.bmp	BMP	74	27	24	BI_RGB	OK	
+bmp_000695.bmp	BMP	77	30	8	BI_RGB	OK	
+bmp_000701.bmp	BMP	80	33	24	BI_RGB	OK	
+bmp_000707.bmp	BMP	32	36	24	BI_RGB	OK	
+bmp_000713.bmp	BMP	35	39	8	BI_RGB	OK	
+bmp_000719.bmp	BMP	38	42	24	BI_RGB	OK	
+bmp_000725.bmp	BMP	41	45	24	BI_RGB	OK	
+bmp_000731.bmp	BMP	44	48	8	BI_RGB	OK	
+bmp_000737.bmp	BMP	47	51	24	BI_RGB	OK	
+bmp_000743.bmp	BMP	50	54	24	BI_RGB	OK	
+bmp_000749.bmp	BMP	53	57	8	BI_RGB	OK	
+bmp_000755.bmp	BMP	56	60	24	BI_RGB	OK	
+bmp_000761.bmp	BMP	59	24	24	BI_RGB	OK	
+bmp_000767.bmp	BMP	62	27	8	BI_RGB	OK	
+bmp_000773.bmp	BMP	65	30	24	BI_RGB	OK	
+bmp_000779.bmp	BMP	68	33	24	BI_RGB	OK	
+bmp_000785.bmp	BMP	71	36	8	BI_RGB	OK	
+bmp_000791.bmp	BMP	74	39	24	BI_RGB	OK	
+bmp_000797.bmp	BMP	77	42	24	BI_RGB	OK	
+bmp_000803.bmp	BMP	80	45	8	BI_RGB	OK	
+bmp_000809.bmp	BMP	32	48	24	BI_RGB	OK	
+bmp_000815.bmp	BMP	35	51	24	BI_RGB	OK	
+bmp_000821.bmp	BMP	38	54	8	BI_RGB	OK	
+bmp_000827.bmp	BMP	41	57	24	BI_RGB	OK	
+bmp_000833.bmp	BMP	44	60	24	BI_RGB	OK	
+bmp_000839.bmp	BMP	47	24	8	BI_RGB	OK	
+bmp_000845.bmp	BMP	50	27	24	BI_RGB	OK	
+bmp_000851.bmp	BMP	53	30	24	BI_RGB	OK	
+bmp_000857.bmp	BMP	56	33	8	BI_RGB	OK	
+bmp_000863.bmp	BMP	59	36	24	BI_RGB	OK	
+bmp_000869.bmp	BMP	62	39	24	BI_RGB	OK	
+bmp_000875.bmp	BMP	65	42	8	BI_RGB	OK	
+bmp_000881.bmp	BMP	68	45	24	BI_RGB	OK	
+bmp_000887.bmp	BMP	71	48	24	BI_RGB	OK	
+bmp_000893.bmp	BMP	74	51	8	BI_RGB	OK	
+bmp_000899.bmp	BMP	77	54	24	BI_RGB	OK	
+bmp_000905.bmp	BMP	80	57	24	BI_RGB	OK	
+bmp_000911.bmp	BMP	32	60	8	BI_RGB	OK	
+bmp_000917.bmp	BMP	35	24	24	BI_RGB	OK	
+bmp_000923.bmp	BMP	38	27	24	BI_RGB	OK	
+bmp_000929.bmp	BMP	41	30	8	BI_RGB	OK	
+bmp_000935.bmp	BMP	44	33	24	BI_RGB	OK	
+bmp_000941.bmp	BMP	47	36	24	BI_RGB	OK	
+bmp_000947.bmp	BMP	50	39	8	BI_RGB	OK	
+bmp_000953.bmp	BMP	53	42	24	BI_RGB	OK	
+bmp_000959.bmp	BMP	56	45	24	BI_RGB	OK	
+bmp_000965.bmp	BMP	59	48	8	BI_RGB	OK	
+bmp_000971.bmp	BMP	62	51	24	BI_RGB	OK	
+bmp_000977.bmp	BMP	65	54	24	BI_RGB	OK	
+bmp_000983.bmp	BMP	68	57	8	BI_RGB	OK	
+bmp_000989.bmp	BMP	71	60	24	BI_RGB	OK	
+bmp_000995.bmp	BMP	74	24	24	BI_RGB	OK	
+gif_000003.gif	GIF	32	24	4	LZW	OK	
+gif_000009.gif	GIF	35	27	4	LZW	OK	
+gif_000015.gif	GIF	38	30	4	LZW	OK	
+gif_000021.gif	GIF	41	33	4	LZW	OK	
+gif_000027.gif	GIF	44	36	4	LZW	OK	
+gif_000033.gif	GIF	47	39	4	LZW	OK	
+gif_000039.gif	GIF	50	42	4	LZW	OK	
+gif_000045.gif	GIF	53	45	4	LZW	OK	
+gif_000051.gif	GIF	56	48	4	LZW	OK	
+gif_000057.gif	GIF	59	51	4	LZW	OK	
+gif_000063.gif	GIF	62	54	4	LZW	OK	
+gif_000069.gif	GIF	65	57	4	LZW	OK	
+gif_000075.gif	GIF	68	60	4	LZW	OK	
+gif_000081.gif	GIF	71	24	4	LZW	OK	
+gif_000087.gif	GIF	74	27	4	LZW	OK	
+gif_000093.gif	GIF	77	30	4	LZW	OK	
+gif_000099.gif	GIF	80	33	4	LZW	OK	
+gif_000105.gif	GIF	32	36	4	LZW	OK	
+gif_000111.gif	GIF	35	39	4	LZW	OK	
+gif_000117.gif	GIF	38	42	4	LZW	OK	
+gif_000123.gif	GIF	41	45	4	LZW	OK	
+gif_000129.gif	GIF	44	48	4	LZW	OK	
+gif_000135.gif	GIF	47	51	4	LZW	OK	
+gif_000141.gif	GIF	50	54	4	LZW	OK	
+gif_000147.gif	GIF	53	57	4	LZW	OK	
+gif_000153.gif	GIF	56	60	4	LZW	OK	
+gif_000159.gif	GIF	59	24	4	LZW	OK	
+gif_000165.gif	GIF	62	27	4	LZW	OK	
+gif_000171.gif	GIF	65	30	4	LZW	OK	
+gif_000177.gif	GIF	68	33	4	LZW	OK	
+gif_000183.gif	GIF	71	36	4	LZW	OK	
+gif_000189.gif	GIF	74	39	4	LZW	OK	
+gif_000195.gif	GIF	77	42	4	LZW	OK	
+gif_000201.gif	GIF	80	45	4	LZW	OK	
+gif_000207.gif	GIF	32	48	4	LZW	OK	
+gif_000213.gif	GIF	35	51	4	LZW	OK	
+gif_000219.gif	GIF	38	54	4	LZW	OK	
+gif_000225.gif	GIF	41	57	4	LZW	OK	
+gif_000231.gif	GIF	44	60	4	LZW	OK	
+gif_000237.gif	GIF	47	24	4	LZW	OK	
+gif_000243.gif	GIF	50	27	4	LZW	OK	
+gif_000249.gif	GIF	53	30	4	LZW	OK	
+gif_000255.gif	GIF	56	33	4	LZW	OK	
+gif_000261.gif	GIF	59	36	4	LZW	OK	
+gif_000267.gif	GIF	62	39	4	LZW	OK	
+gif_000273.gif	GIF	65	42	4	LZW	OK	
+gif_000279.gif	GIF	68	45	4	LZW	OK	
+gif_000285.gif	GIF	71	48	4	LZW	OK	
+gif_000291.gif	GIF	74	51	4	LZW	OK	
+gif_000297.gif	GIF	77	54	4	LZW	OK	
+gif_000303.gif	GIF	80	57	4	LZW	OK	
+gif_000309.gif	GIF	32	60	4	LZW	OK	
+gif_000315.gif	GIF	35	24	4	LZW	OK	
+gif_000321.gif	GIF	38	27	4	LZW	OK	
+gif_000327.gif	GIF	41	30	4	LZW	OK	
+gif_000333.gif	GIF	44	33	4	LZW	OK	
+gif_000339.gif	GIF	47	36	4	LZW	OK	
+gif_000345.gif	GIF	50	39	4	LZW	OK	
+gif_000351.gif	GIF	53	42	4	LZW	OK	
+gif_000357.gif	GIF	56	45	4	LZW	OK	
+gif_000363.gif	GIF	59	48	4	LZW	OK	
+gif_000369.gif	GIF	62	51	4	LZW	OK	
+gif_000375.gif	GIF	65	54	4	LZW	OK	
+gif_000381.gif	GIF	68	57	4	LZW	OK	
+gif_000387.gif	GIF	71	60	4	LZW	OK	
+gif_000393.gif	GIF	74	24	4	LZW	OK	
+gif_000399.gif	GIF	77	27	4	LZW	OK	
+gif_000405.gif	GIF	80	30	4	LZW	OK	
+gif_000411.gif	GIF	32	33	4	LZW	OK	
+gif_000417.gif	GIF	35	36	4	LZW	OK	
+gif_000423.gif	GIF	38	39	4	LZW	OK	
+gif_000429.gif	GIF	41	42	4	LZW	OK	
+gif_000435.gif	GIF	44	45	4	LZW	OK	
+gif_000441.gif	GIF	47	48	4	LZW	OK	
+gif_000447.gif	GIF	50	51	4	LZW	OK	
+gif_000453.gif	GIF	53	54	4	LZW	OK	
+gif_000459.gif	GIF	56	57	4	LZW	OK	
+gif_000465.gif	GIF	59	60	4	LZW	OK	
+gif_000471.gif	GIF	62	24	4	LZW	OK	
+gif_000477.gif	GIF	65	27	4	LZW	OK	
+gif_000483.gif	GIF	68	30	4	LZW	OK	
+gif_000489.gif	GIF	71	33	4	LZW	OK	
+gif_000495.gif	GIF	74	36	4	LZW	OK	
+gif_000501.gif	GIF	77	39	4	LZW	OK	
+gif_000507.gif	GIF	80	42	4	LZW	OK	
+gif_000513.gif	GIF	32	45	4	LZW	OK	
+gif_000519.gif	GIF	35	48	4	LZW	OK	
+gif_000525.gif	GIF	38	51	4	LZW	OK	
+gif_000531.gif	GIF	41	54	4	LZW	OK	
+gif_000537.gif	GIF	44	57	4	LZW	OK	
+gif_000543.gif	GIF	47	60	4	LZW	OK	
+gif_000549.gif	GIF	50	24	4	LZW	OK	
+gif_000555.gif	GIF	53	27	4	LZW	OK	
+gif_000561.gif	GIF	56	30	4	LZW	OK	
+gif_000567.gif	GIF	59	33	4	LZW	OK	
+gif_000573.gif	GIF	62	36	4	LZW	OK	
+gif_000579.gif	GIF	65	39	4	LZW	OK	
+gif_000585.gif	GIF	68	42	4	LZW	OK	
+gif_000591.gif	GIF	71	45	4	LZW	OK	
+gif_000597.gif	GIF	74	48	4	LZW	OK	
+gif_000603.gif	GIF	32	24	4	LZW	OK	
+gif_000609.gif	GIF	35	27	4	LZW	OK	
+gif_000615.gif	GIF	38	30	4	LZW	OK	
+gif_000621.gif	GIF	41	33	4	LZW	OK	
+gif_000627.gif	GIF	44	36	4	LZW	OK	
+gif_000633.gif	GIF	47	39	4	LZW	OK	
+gif_000639.gif	GIF	50	42	4	LZW	OK	
+gif_000645.gif	GIF	53	45	4	LZW	OK	
+gif_000651.gif	GIF	56	48	4	LZW	OK	
+gif_000657.gif	GIF	59	51	4	LZW	OK	
+gif_000663.gif	GIF	62	54	4	LZW	OK	
+gif_000669.gif	GIF	65	57	4	LZW	OK	
+gif_000675.gif	GIF	68	60	4	LZW	OK	
+gif_000681.gif	GIF	71	24	4	LZW	OK	
+gif_000687.gif	GIF	74	27	4	LZW	OK	
+gif_000693.gif	GIF	77	30	4	LZW	OK	
+gif_000699.gif	GIF	80	33	4	LZW	OK	
+gif_000705.gif	GIF	32	36	4	LZW	OK	
+gif_000711.gif	GIF	35	39	4	LZW	OK	
+gif_000717.gif	GIF	38	42	4	LZW	OK	
+gif_000723.gif	GIF	41	45	4	LZW	OK	
+gif_000729.gif	GIF	44	48	4	LZW	OK	
+gif_000735.gif	GIF	47	51	4	LZW	OK	
+gif_000741.gif	GIF	50	54	4	LZW	OK	
+gif_000747.gif	GIF	53	57	4	LZW	OK	
+gif_000753.gif	GIF	56	60	4	LZW	OK	
+gif_000759.gif	GIF	59	24	4	LZW	OK	
+gif_000765.gif	GIF	62	27	4	LZW	OK	
+gif_000771.gif	GIF	65	30	4	LZW	OK	
+gif_000777.gif	GIF	68	33	4	LZW	OK	
+gif_000783.gif	GIF	71	36	4	LZW	OK	
+gif_000789.gif	GIF	74	39	4	LZW	OK	
+gif_000795.gif	GIF	77	42	4	LZW	OK	
+gif_000801.gif	GIF	80	45	4	LZW	OK	
+gif_000807.gif	GIF	32	48	4	LZW	OK	
+gif_000813.gif	GIF	35	51	4	LZW	OK	
+gif_000819.gif	GIF	38	54	4	LZW	OK	
+gif_000825.gif	GIF	41	57	4	LZW	OK	
+gif_000831.gif	GIF	44	60	4	LZW	OK	
+gif_000837.gif	GIF	47	24	4	LZW	OK	
+gif_000843.gif	GIF	50	27	4	LZW	OK	
+gif_000849.gif	GIF	53	30	4	LZW	OK	
+gif_000855.gif	GIF	56	33	4	LZW	OK	
+gif_000861.gif	GIF	59	36	4	LZW	OK	
+gif_000867.gif	GIF	62	39	4	LZW	OK	
+gif_000873.gif	GIF	65	42	4	LZW	OK	
+gif_000879.gif	GIF	68	45	4	LZW	OK	
+gif_000885.gif	GIF	71	48	4	LZW	OK	
+gif_000891.gif	GIF	74	51	4	LZW	OK	
+gif_000897.gif	GIF	77	54	4	LZW	OK	
+gif_000903.gif	GIF	80	57	4	LZW	OK	
+gif_000909.gif	GIF	32	60	4	LZW	OK	
+gif_000915.gif	GIF	35	24	4	LZW	OK	
+gif_000921.gif	GIF	38	27	4	LZW	OK	
+gif_000927.gif	GIF	41	30	4	LZW	OK	
+gif_000933.gif	GIF	44	33	4	LZW	OK	
+gif_000939.gif	GIF	47	36	4	LZW	OK	
+gif_000945.gif	GIF	50	39	4	LZW	OK	
+gif_000951.gif	GIF	53	42	4	LZW	OK	
+gif_000957.gif	GIF	56	45	4	LZW	OK	
+gif_000963.gif	GIF	59	48	4	LZW	OK	
+gif_000969.gif	GIF	62	51	4	LZW	OK	
+gif_000975.gif	GIF	65	54	4	LZW	OK	
+gif_000981.gif	GIF	68	57	4	LZW	OK	
+gif_000987.gif	GIF	71	60	4	LZW	OK	
+gif_000993.gif	GIF	74	24	4	LZW	OK	
+gif_000999.gif	GIF	77	27	4	LZW	OK	
+jpeg_000001.jpg	JPEG	32	24	24	JPEG прогрессивный	OK	
+jpeg_000007.jpg	JPEG	35	27	24	JPEG DCT	OK	
+jpeg_000013.jpg	JPEG	38	30	24	JPEG прогрессивный	OK	
+jpeg_000019.jpg	JPEG	41	33	24	JPEG DCT	OK	
+jpeg_000025.jpg	JPEG	44	36	24	JPEG прогрессивный	OK	
+jpeg_000031.jpg	JPEG	47	39	24	JPEG DCT	OK	
+jpeg_000037.jpg	JPEG	50	42	24	JPEG прогрессивный	OK	
+jpeg_000043.jpg	JPEG	53	45	24	JPEG DCT	OK	
+jpeg_000049.jpg	JPEG	56	48	24	JPEG прогрессивный	OK	
+jpeg_000055.jpg	JPEG	59	51	24	JPEG DCT	OK	
+jpeg_000061.jpg	JPEG	62	54	24	JPEG прогрессивный	OK	
+jpeg_000067.jpg	JPEG	65	57	24	JPEG DCT	OK	
+jpeg_000073.jpg	JPEG	68	60	24	JPEG прогрессивный	OK	
+jpeg_000079.jpg	JPEG	71	24	24	JPEG DCT	OK	
+jpeg_000085.jpg	JPEG	74	27	24	JPEG прогрессивный	OK	
+jpeg_000091.jpg	JPEG	77	30	24	JPEG DCT	OK	
+jpeg_000097.jpg	JPEG	80	33	24	JPEG прогрессивный	OK	
+jpeg_000103.jpg	JPEG	32	36	24	JPEG DCT	OK	
+jpeg_000109.jpg	JPEG	35	39	24	JPEG прогрессивный	OK	
+jpeg_000115.jpg	JPEG	38	42	24	JPEG DCT	OK	
+jpeg_000121.jpg	JPEG	41	45	24	JPEG прогрессивный	OK	
+jpeg_000127.jpg	JPEG	44	48	24	JPEG DCT	OK	
+jpeg_000133.jpg	JPEG	47	51	24	JPEG прогрессивный	OK	
+jpeg_000139.jpg	JPEG	50	54	24	JPEG DCT	OK	
+jpeg_000145.jpg	JPEG	53	57	24	JPEG прогрессивный	OK	
+jpeg_000151.jpg	JPEG	56	60	24	JPEG DCT	OK	
+jpeg_000157.jpg	JPEG	59	24	24	JPEG прогрессивный	OK	
+jpeg_000163.jpg	JPEG	62	27	24	JPEG DCT	OK	
+jpeg_000169.jpg	JPEG	65	30	24	JPEG прогрессивный	OK	
+jpeg_000175.jpg	JPEG	68	33	24	JPEG DCT	OK	
+jpeg_000181.jpg	JPEG	71	36	24	JPEG прогрессивный	OK	
+jpeg_000187.jpg	JPEG	74	39	24	JPEG DCT	OK	
+jpeg_000193.jpg	JPEG	77	42	24	JPEG прогрессивный	OK	
+jpeg_000199.jpg	JPEG	80	45	24	JPEG DCT	OK	
+jpeg_000205.jpg	JPEG	32	48	24	JPEG прогрессивный	OK	
+jpeg_000211.jpg	JPEG	35	51	24	JPEG DCT	OK	
+jpeg_000217.jpg	JPEG	38	54	24	JPEG прогрессивный	OK	
+jpeg_000223.jpg	JPEG	41	57	24	JPEG DCT	OK	
+jpeg_000229.jpg	JPEG	44	60	24	JPEG прогрессивный	OK	
+jpeg_000235.jpg	JPEG	47	24	24	JPEG DCT	OK	
+jpeg_000241.jpg	JPEG	50	27	24	JPEG прогрессивный	OK	
+jpeg_000247.jpg	JPEG	53	30	24	JPEG DCT	OK	
+jpeg_000253.jpg	JPEG	56	33	24	JPEG прогрессивный	OK	
+jpeg_000259.jpg	JPEG	59	36	24	JPEG DCT	OK	
+jpeg_000265.jpg	JPEG	62	39	24	JPEG прогрессивный	OK	
+jpeg_000271.jpg	JPEG	65	42	24	JPEG DCT	OK	
+jpeg_000277.jpg	JPEG	68	45	24	JPEG прогрессивный	OK	
+jpeg_000283.jpg	JPEG	71	48	24	JPEG DCT	OK	
+jpeg_000289.jpg	JPEG	74	51	24	JPEG прогрессивный	OK	
+jpeg_000295.jpg	JPEG	77	54	24	JPEG DCT	OK	
+jpeg_000301.jpg	JPEG	80	57	24	JPEG прогрессивный	OK	
+jpeg_000307.jpg	JPEG	32	60	24	JPEG DCT	OK	
+jpeg_000313.jpg	JPEG	35	24	24	JPEG прогрессивный	OK	
+jpeg_000319.jpg	JPEG	38	27	24	JPEG DCT	OK	
+jpeg_000325.jpg	JPEG	41	30	24	JPEG прогрессивный	OK	
+jpeg_000331.jpg	JPEG	44	33	24	JPEG DCT	OK	
+jpeg_000337.jpg	JPEG	47	36	24	JPEG прогрессивный	OK	
+jpeg_000343.jpg	JPEG	50	39	24	JPEG DCT	OK	
+jpeg_000349.jpg	JPEG	53	42	24	JPEG прогрессивный	OK	
+jpeg_000355.jpg	JPEG	56	45	24	JPEG DCT	OK	
+jpeg_000361.jpg	JPEG	59	48	24	JPEG прогрессивный	OK	
+jpeg_000367.jpg	JPEG	62	51	24	JPEG DCT	OK	
+jpeg_000373.jpg	JPEG	65	54	24	JPEG прогрессивный	OK	
+jpeg_000379.jpg	JPEG	68	57	24	JPEG DCT	OK	
+jpeg_000385.jpg	JPEG	71	60	24	JPEG прогрессивный	OK	
+jpeg_000391.jpg	JPEG	74	24	24	JPEG DCT	OK	
+jpeg_000397.jpg	JPEG	77	27	24	JPEG прогрессивный	OK	
+jpeg_000403.jpg	JPEG	80	30	24	JPEG DCT	OK	
+jpeg_000409.jpg	JPEG	32	33	24	JPEG прогрессивный	OK	
+jpeg_000415.jpg	JPEG	35	36	24	JPEG DCT	OK	
+jpeg_000421.jpg	JPEG	38	39	24	JPEG прогрессивный	OK	
+jpeg_000427.jpg	JPEG	41	42	24	JPEG DCT	OK	
+jpeg_000433.jpg	JPEG	44	45	24	JPEG прогрессивный	OK	
+jpeg_000439.jpg	JPEG	47	48	24	JPEG DCT	OK	
+jpeg_000445.jpg	JPEG	50	51	24	JPEG прогрессивный	OK	
+jpeg_000451.jpg	JPEG	53	54	24	JPEG DCT	OK	
+jpeg_000457.jpg	JPEG	56	57	24	JPEG прогрессивный	OK	
+jpeg_000463.jpg	JPEG	59	60	24	JPEG DCT	OK	
+jpeg_000469.jpg	JPEG	62	24	24	JPEG прогрессивный	OK	
+jpeg_000475.jpg	JPEG	65	27	24	JPEG DCT	OK	
+jpeg_000481.jpg	JPEG	68	30	24	JPEG прогрессивный	OK	
+jpeg_000487.jpg	JPEG	71	33	24	JPEG DCT	OK	
+jpeg_000493.jpg	JPEG	74	36	24	JPEG прогрессивный	OK	
+jpeg_000499.jpg	JPEG	77	39	24	JPEG DCT	OK	
+jpeg_000505.jpg	JPEG	80	42	24	JPEG прогрессивный	OK	
+jpeg_000511.jpg	JPEG	32	45	24	JPEG DCT	OK	
+jpeg_000517.jpg	JPEG	35	48	24	JPEG прогрессивный	OK	
+jpeg_000523.jpg	JPEG	38	51	24	JPEG DCT	OK	
+jpeg_000529.jpg	JPEG	41	54	24	JPEG прогрессивный	OK	
+jpeg_000535.jpg	JPEG	44	57	24	JPEG DCT	OK	
+jpeg_000541.jpg	JPEG	47	60	24	JPEG прогрессивный	OK	
+jpeg_000547.jpg	JPEG	50	24	24	JPEG DCT	OK	
+jpeg_000553.jpg	JPEG	53	27	24	JPEG прогрессивный	OK	
+jpeg_000559.jpg	JPEG	56	30	24	JPEG DCT	OK	
+jpeg_000565.jpg	JPEG	59	33	24	JPEG прогрессивный	OK	
+jpeg_000571.jpg	JPEG	62	36	24	JPEG DCT	OK	
+jpeg_000577.jpg	JPEG	65	39	24	JPEG прогрессивный	OK	
+jpeg_000583.jpg	JPEG	68	42	24	JPEG DCT	OK	
+jpeg_000589.jpg	JPEG	71	45	24	JPEG прогрессивный	OK	
+jpeg_000595.jpg	JPEG	74	48	24	JPEG DCT	OK	
+jpeg_000601.jpg	JPEG	32	24	24	JPEG прогрессивный	OK	
+jpeg_000607.jpg	JPEG	35	27	24	JPEG DCT	OK	
+jpeg_000613.jpg	JPEG	38	30	24	JPEG прогрессивный	OK	
+jpeg_000619.jpg	JPEG	41	33	24	JPEG DCT	OK	
+jpeg_000625.jpg	JPEG	44	36	24	JPEG прогрессивный	OK	
+jpeg_000631.jpg	JPEG	47	39	24	JPEG DCT	OK	
+jpeg_000637.jpg	JPEG	50	42	24	JPEG прогрессивный	OK	
+jpeg_000643.jpg	JPEG	53	45	24	JPEG DCT	OK	
+jpeg_000649.jpg	JPEG	56	48	24	JPEG прогрессивный	OK	
+jpeg_000655.jpg	JPEG	59	51	24	JPEG DCT	OK	
+jpeg_000661.jpg	JPEG	62	54	24	JPEG прогрессивный	OK	
+jpeg_000667.jpg	JPEG	65	57	24	JPEG DCT	OK	
+jpeg_000673.jpg	JPEG	68	60	24	JPEG прогрессивный	OK	
+jpeg_000679.jpg	JPEG	71	24	24	JPEG DCT	OK	
+jpeg_000685.jpg	JPEG	74	27	24	JPEG прогрессивный	OK	
+jpeg_000691.jpg	JPEG	77	30	24	JPEG DCT	OK	
+jpeg_000697.jpg	JPEG	80	33	24	JPEG прогрессивный	OK	
+jpeg_000703.jpg	JPEG	32	36	24	JPEG DCT	OK	
+jpeg_000709.jpg	JPEG	35	39	24	JPEG прогрессивный	OK	
+jpeg_000715.jpg	JPEG	38	42	24	JPEG DCT	OK	
+jpeg_000721.jpg	JPEG	41	45	24	JPEG прогрессивный	OK	
+jpeg_000727.jpg	JPEG	44	48	24	JPEG DCT	OK	
+jpeg_000733.jpg	JPEG	47	51	24	JPEG прогрессивный	OK	
+jpeg_000739.jpg	JPEG	50	54	24	JPEG DCT	OK	
+jpeg_000745.jpg	JPEG	53	57	24	JPEG прогрессивный	OK	
+jpeg_000751.jpg	JPEG	56	60	24	JPEG DCT	OK	
+jpeg_000757.jpg	JPEG	59	24	24	JPEG прогрессивный	OK	
+jpeg_000763.jpg	JPEG	62	27	24	JPEG DCT	OK	
+jpeg_000769.jpg	JPEG	65	30	24	JPEG прогрессивный	OK	
+jpeg_000775.jpg	JPEG	68	33	24	JPEG DCT	OK	
+jpeg_000781.jpg	JPEG	71	36	24	JPEG прогрессивный	OK	
+jpeg_000787.jpg	JPEG	74	39	24	JPEG DCT	OK	
+jpeg_000793.jpg	JPEG	77	42	24	JPEG прогрессивный	OK	
+jpeg_000799.jpg	JPEG	80	45	24	JPEG DCT	OK	
+jpeg_000805.jpg	JPEG	32	48	24	JPEG прогрессивный	OK	
+jpeg_000811.jpg	JPEG	35	51	24	JPEG DCT	OK	
+jpeg_000817.jpg	JPEG	38	54	24	JPEG прогрессивный	OK	
+jpeg_000823.jpg	JPEG	41	57	24	JPEG DCT	OK	
+jpeg_000829.jpg	JPEG	44	60	24	JPEG прогрессивный	OK	
+jpeg_000835.jpg	JPEG	47	24	24	JPEG DCT	OK	
+jpeg_000841.jpg	JPEG	50	27	24	JPEG прогрессивный	OK	
+jpeg_000847.jpg	JPEG	53	30	24	JPEG DCT	OK	
+jpeg_000853.jpg	JPEG	56	33	24	JPEG прогрессивный	OK	
+jpeg_000859.jpg	JPEG	59	36	24	JPEG DCT	OK	
+jpeg_000865.jpg	JPEG	62	39	24	JPEG прогрессивный	OK	
+jpeg_000871.jpg	JPEG	65	42	24	JPEG DCT	OK	
+jpeg_000877.jpg	JPEG	68	45	24	JPEG прогрессивный	OK	
+jpeg_000883.jpg	JPEG	71	48	24	JPEG DCT	OK	
+jpeg_000889.jpg	JPEG	74	51	24	JPEG прогрессивный	OK	
+jpeg_000895.jpg	JPEG	77	54	24	JPEG DCT	OK	
+jpeg_000901.jpg	JPEG	80	57	24	JPEG прогрессивный	OK	
+jpeg_000907.jpg	JPEG	32	60	24	JPEG DCT	OK	
+jpeg_000913.jpg	JPEG	35	24	24	JPEG прогрессивный	OK	
+jpeg_000919.jpg	JPEG	38	27	24	JPEG DCT	OK	
+jpeg_000925.jpg	JPEG	41	30	24	JPEG прогрессивный	OK	
+jpeg_000931.jpg	JPEG	44	33	24	JPEG DCT	OK	
+jpeg_000937.jpg	JPEG	47	36	24	JPEG прогрессивный	OK	
+jpeg_000943.jpg	JPEG	50	39	24	JPEG DCT	OK	
+jpeg_000949.jpg	JPEG	53	42	24	JPEG прогрессивный	OK	
+jpeg_000955.jpg	JPEG	56	45	24	JPEG DCT	OK	
+jpeg_000961.jpg	JPEG	59	48	24	JPEG прогрессивный	OK	
+jpeg_000967.jpg	JPEG	62	51	24	JPEG DCT	OK	
+jpeg_000973.jpg	JPEG	65	54	24	JPEG прогрессивный	OK	
+jpeg_000979.jpg	JPEG	68	57	24	JPEG DCT	OK	
+jpeg_000985.jpg	JPEG	71	60	24	JPEG прогрессивный	OK	
+jpeg_000991.jpg	JPEG	74	24	24	JPEG DCT	OK	
+jpeg_000997.jpg	JPEG	77	27	24	JPEG прогрессивный	OK	
+pcx_000006.pcx	PCX	32	24	8	RLE	OK	
+pcx_000012.pcx	PCX	35	27	24	RLE	OK	
+pcx_000018.pcx	PCX	38	30	24	RLE	OK	
+pcx_000024.pcx	PCX	41	33	8	RLE	OK	
+pcx_000030.pcx	PCX	44	36	24	RLE	OK	
+pcx_000036.pcx	PCX	47	39	24	RLE	OK	
+pcx_000042.pcx	PCX	50	42	8	RLE	OK	
+pcx_000048.pcx	PCX	53	45	24	RLE	OK	
+pcx_000054.pcx	PCX	56	48	24	RLE	OK	
+pcx_000060.pcx	PCX	59	51	8	RLE	OK	
+pcx_000066.pcx	PCX	62	54	24	RLE	OK	
+pcx_000072.pcx	PCX	65	57	24	RLE	OK	
+pcx_000078.pcx	PCX	68	60	8	RLE	OK	
+pcx_000084.pcx	PCX	71	24	24	RLE	OK	
+pcx_000090.pcx	PCX	74	27	24	RLE	OK	
+pcx_000096.pcx	PCX	77	30	8	RLE	OK	
+pcx_000102.pcx	PCX	80	33	24	RLE	OK	
+pcx_000108.pcx	PCX	32	36	24	RLE	OK	
+pcx_000114.pcx	PCX	35	39	8	RLE	OK	
+pcx_000120.pcx	PCX	38	42	24	RLE	OK	
+pcx_000126.pcx	PCX	41	45	24	RLE	OK	
+pcx_000132.pcx	PCX	44	48	8	RLE	OK	
+pcx_000138.pcx	PCX	47	51	24	RLE	OK	
+pcx_000144.pcx	PCX	50	54	24	RLE	OK	
+pcx_000150.pcx	PCX	53	57	8	RLE	OK	
+pcx_000156.pcx	PCX	56	60	24	RLE	OK	
+pcx_000162.pcx	PCX	59	24	24	RLE	OK	
+pcx_000168.pcx	PCX	62	27	8	RLE	OK	
+pcx_000174.pcx	PCX	65	30	24	RLE	OK	
+pcx_000180.pcx	PCX	68	33	24	RLE	OK	
+pcx_000186.pcx	PCX	71	36	8	RLE	OK	
+pcx_000192.pcx	PCX	74	39	24	RLE	OK	
+pcx_000198.pcx	PCX	77	42	24	RLE	OK	
+pcx_000204.pcx	PCX	80	45	8	RLE	OK	
+pcx_000210.pcx	PCX	32	48	24	RLE	OK	
+pcx_000216.pcx	PCX	35	51	24	RLE	OK	
+pcx_000222.pcx	PCX	38	54	8	RLE	OK	
+pcx_000228.pcx	PCX	41	57	24	RLE	OK	
+pcx_000234.pcx	PCX	44	60	24	RLE	OK	
+pcx_000240.pcx	PCX	47	24	8	RLE	OK	
+pcx_000246.pcx	PCX	50	27	24	RLE	OK	
+pcx_000252.pcx	PCX	53	30	24	RLE	OK	
+pcx_000258.pcx	PCX	56	33	8	RLE	OK	
+pcx_000264.pcx	PCX	59	36	24	RLE	OK	
+pcx_000270.pcx	PCX	62	39	24	RLE	OK	
+pcx_000276.pcx	PCX	65	42	8	RLE	OK	
+pcx_000282.pcx	PCX	68	45	24	RLE	OK	
+pcx_000288.pcx	PCX	71	48	24	RLE	OK	
+pcx_000294.pcx	PCX	74	51	8	RLE	OK	
+pcx_000300.pcx	PCX	77	54	24	RLE	OK	
+pcx_000306.pcx	PCX	80	57	24	RLE	OK	
+pcx_000312.pcx	PCX	32	60	8	RLE	OK	
+pcx_000318.pcx	PCX	35	24	24	RLE	OK	
+pcx_000324.pcx	PCX	38	27	24	RLE	OK	
+pcx_000330.pcx	PCX	41	30	8	RLE	OK	
+pcx_000336.pcx	PCX	44	33	24	RLE	OK	
+pcx_000342.pcx	PCX	47	36	24	RLE	OK	
+pcx_000348.pcx	PCX	50	39	8	RLE	OK	
+pcx_000354.pcx	PCX	53	42	24	RLE	OK	
+pcx_000360.pcx	PCX	56	45	24	RLE	OK	
+pcx_000366.pcx	PCX	59	48	8	RLE	OK	
+pcx_000372.pcx	PCX	62	51	24	RLE	OK	
+pcx_000378.pcx	PCX	65	54	24	RLE	OK	
+pcx_000384.pcx	PCX	68	57	8	RLE	OK	
+pcx_000390.pcx	PCX	71	60	24	RLE	OK	
+pcx_000396.pcx	PCX	74	24	24	RLE	OK	
+pcx_000402.pcx	PCX	77	27	8	RLE	OK	
+pcx_000408.pcx	PCX	80	30	24	RLE	OK	
+pcx_000414.pcx	PCX	32	33	24	RLE	OK	
+pcx_000420.pcx	PCX	35	36	8	RLE	OK	
+pcx_000426.pcx	PCX	38	39	24	RLE	OK	
+pcx_000432.pcx	PCX	41	42	24	RLE	OK	
+pcx_000438.pcx	PCX	44	45	8	RLE	OK	
+pcx_000444.pcx	PCX	47	48	24	RLE	OK	
+pcx_000450.pcx	PCX	50	51	24	RLE	OK	
+pcx_000456.pcx	PCX	53	54	8	RLE	OK	
+pcx_000462.pcx	PCX	56	57	24	RLE	OK	
+pcx_000468.pcx	PCX	59	60	24	RLE	OK	
+pcx_000474.pcx	PCX	62	24	8	RLE	OK	
+pcx_000480.pcx	PCX	65	27	24	RLE	OK	
+pcx_000486.pcx	PCX	68	30	24	RLE	OK	
+pcx_000492.pcx	PCX	71	33	8	RLE	OK	
+pcx_000498.pcx	PCX	74	36	24	RLE	OK	
+pcx_000504.pcx	PCX	77	39	24	RLE	OK	
+pcx_000510.pcx	PCX	80	42	8	RLE	OK	
+pcx_000516.pcx	PCX	32	45	24	RLE	OK	
+pcx_000522.pcx	PCX	35	48	24	RLE	OK	
+pcx_000528.pcx	PCX	38	51	8	RLE	OK	
+pcx_000534.pcx	PCX	41	54	24	RLE	OK	
+pcx_000540.pcx	PCX	44	57	24	RLE	OK	
+pcx_000546.pcx	PCX	47	60	8	RLE	OK	
+pcx_000552.pcx	PCX	50	24	24	RLE	OK	
+pcx_000558.pcx	PCX	53	27	24	RLE	OK	
+pcx_000564.pcx	PCX	56	30	8	RLE	OK	
+pcx_000570.pcx	PCX	59	33	24	RLE	OK	
+pcx_000576.pcx	PCX	62	36	24	RLE	OK	
+pcx_000582.pcx	PCX	65	39	8	RLE	OK	
+pcx_000588.pcx	PCX	68	42	24	RLE	OK	
+pcx_000594.pcx	PCX	71	45	24	RLE	OK	
+pcx_000600.pcx	PCX	74	48	8	RLE	OK	
+pcx_000606.pcx	PCX	32	24	8	RLE	OK	
+pcx_000612.pcx	PCX	35	27	24	RLE	OK	
+pcx_000618.pcx	PCX	38	30	24	RLE	OK	
+pcx_000624.pcx	PCX	41	33	8	RLE	OK	
+pcx_000630.pcx	PCX	44	36	24	RLE	OK	
+pcx_000636.pcx	PCX	47	39	24	RLE	OK	
+pcx_000642.pcx	PCX	50	42	8	RLE	OK	
+pcx_000648.pcx	PCX	53	45	24	RLE	OK	
+pcx_000654.pcx	PCX	56	48	24	RLE	OK	
+pcx_000660.pcx	PCX	59	51	8	RLE	OK	
+pcx_000666.pcx	PCX	62	54	24	RLE	OK	
+pcx_000672.pcx	PCX	65	57	24	RLE	OK	
+pcx_000678.pcx	PCX	68	60	8	RLE	OK	
+pcx_000684.pcx	PCX	71	24	24	RLE	OK	
+pcx_000690.pcx	PCX	74	27	24	RLE	OK	
+pcx_000696.pcx	PCX	77	30	8	RLE	OK	
+pcx_000702.pcx	PCX	80	33	24	RLE	OK	
+pcx_000708.pcx	PCX	32	36	24	RLE	OK	
+pcx_000714.pcx	PCX	35	39	8	RLE	OK	
+pcx_000720.pcx	PCX	38	42	24	RLE	OK	
+pcx_000726.pcx	PCX	41	45	24	RLE	OK	
+pcx_000732.pcx	PCX	44	48	8	RLE	OK	
+pcx_000738.pcx	PCX	47	51	24	RLE	OK	
+pcx_000744.pcx	PCX	50	54	24	RLE	OK	
+pcx_000750.pcx	PCX	53	57	8	RLE	OK	
+pcx_000756.pcx	PCX	56	60	24	RLE	OK	
+pcx_000762.pcx	PCX	59	24	24	RLE	OK	
+pcx_000768.pcx	PCX	62	27	8	RLE	OK	
+pcx_000774.pcx	PCX	65	30	24	RLE	OK	
+pcx_000780.pcx	PCX	68	33	24	RLE	OK	
+pcx_000786.pcx	PCX	71	36	8	RLE	OK	
+pcx_000792.pcx	PCX	74	39	24	RLE	OK	
+pcx_000798.pcx	PCX	77	42	24	RLE	OK	
+pcx_000804.pcx	PCX	80	45	8	RLE	OK	
+pcx_000810.pcx	PCX	32	48	24	RLE	OK	
+pcx_000816.pcx	PCX	35	51	24	RLE	OK	
+pcx_000822.pcx	PCX	38	54	8	RLE	OK	
+pcx_000828.pcx	PCX	41	57	24	RLE	OK	
+pcx_000834.pcx	PCX	44	60	24	RLE	OK	
+pcx_000840.pcx	PCX	47	24	8	RLE	OK	
+pcx_000846.pcx	PCX	50	27	24	RLE	OK	
+pcx_000852.pcx	PCX	53	30	24	RLE	OK	
+pcx_000858.pcx	PCX	56	33	8	RLE	OK	
+pcx_000864.pcx	PCX	59	36	24	RLE	OK	
+pcx_000870.pcx	PCX	62	39	24	RLE	OK	
+pcx_000876.pcx	PCX	65	42	8	RLE	OK	
+pcx_000882.pcx	PCX	68	45	24	RLE	OK	
+pcx_000888.pcx	PCX	71	48	24	RLE	OK	
+pcx_000894.pcx	PCX	74	51	8	RLE	OK	
+pcx_000900.pcx	PCX	77	54	24	RLE	OK	
+pcx_000906.pcx	PCX	80	57	24	RLE	OK	
+pcx_000912.pcx	PCX	32	60	8	RLE	OK	
+pcx_000918.pcx	PCX	35	24	24	RLE	OK	
+pcx_000924.pcx	PCX	38	27	24	RLE	OK	
+pcx_000930.pcx	PCX	41	30	8	RLE	OK	
+pcx_000936.pcx	PCX	44	33	24	RLE	OK	
+pcx_000942.pcx	PCX	47	36	24	RLE	OK	
+pcx_000948.pcx	PCX	50	39	8	RLE	OK	
+pcx_000954.pcx	PCX	53	42	24	RLE	OK	
+pcx_000960.pcx	PCX	56	45	24	RLE	OK	
+pcx_000966.pcx	PCX	59	48	8	RLE	OK	
+pcx_000972.pcx	PCX	62	51	24	RLE	OK	
+pcx_000978.pcx	PCX	65	54	24	RLE	OK	
+pcx_000984.pcx	PCX	68	57	8	RLE	OK	
+pcx_000990.pcx	PCX	71	60	24	RLE	OK	
+pcx_000996.pcx	PCX	74	24	24	RLE	OK	
+png_000002.png	PNG	32	24	4	Deflate	OK	
+png_000008.png	PNG	35	27	24	Deflate	OK	
+png_000014.png	PNG	38	30	24	Deflate	OK	
+png_000020.png	PNG	41	33	4	Deflate	OK	
+png_000026.png	PNG	44	36	24	Deflate	OK	
+png_000032.png	PNG	47	39	24	Deflate	OK	
+png_000038.png	PNG	50	42	4	Deflate	OK	
+png_000044.png	PNG	53	45	24	Deflate	OK	
+png_000050.png	PNG	56	48	24	Deflate	OK	
+png_000056.png	PNG	59	51	4	Deflate	OK	
+png_000062.png	PNG	62	54	24	Deflate	OK	
+png_000068.png	PNG	65	57	24	Deflate	OK	
+png_000074.png	PNG	68	60	4	Deflate	OK	
+png_000080.png	PNG	71	24	24	Deflate	OK	
+png_000086.png	PNG	74	27	24	Deflate	OK	
+png_000092.png	PNG	77	30	4	Deflate	OK	
+png_000098.png	PNG	80	33	24	Deflate	OK	
+png_000104.png	PNG	32	36	24	Deflate	OK	
+png_000110.png	PNG	35	39	4	Deflate	OK	
+png_000116.png	PNG	38	42	24	Deflate	OK	
+png_000122.png	PNG	41	45	24	Deflate	OK	
+png_000128.png	PNG	44	48	4	Deflate	OK	
+png_000134.png	PNG	47	51	24	Deflate	OK	
+png_000140.png	PNG	50	54	24	Deflate	OK	
+png_000146.png	PNG	53	57	4	Deflate	OK	
+png_000152.png	PNG	56	60	24	Deflate	OK	
+png_000158.png	PNG	59	24	24	Deflate	OK	
+png_000164.png	PNG	62	27	4	Deflate	OK	
+png_000170.png	PNG	65	30	24	Deflate	OK	
+png_000176.png	PNG	68	33	24	Deflate	OK	
+png_000182.png	PNG	71	36	4	Deflate	OK	
+png_000188.png	PNG	74	39	24	Deflate	OK	
+png_000194.png	PNG	77	42	24	Deflate	OK	
+png_000200.png	PNG	80	45	4	Deflate	OK	
+png_000206.png	PNG	32	48	24	Deflate	OK	
+png_000212.png	PNG	35	51	24	Deflate	OK	
+png_000218.png	PNG	38	54	4	Deflate	OK	
+png_000224.png	PNG	41	57	24	Deflate	OK	
+png_000230.png	PNG	44	60	24	Deflate	OK	
+png_000236.png	PNG	47	24	4	Deflate	OK	
+png_000242.png	PNG	50	27	24	Deflate	OK	
+png_000248.png	PNG	53	30	24	Deflate	OK	
+png_000254.png	PNG	56	33	4	Deflate	OK	
+png_000260.png	PNG	59	36	24	Deflate	OK	
+png_000266.png	PNG	62	39	24	Deflate	OK	
+png_000272.png	PNG	65	42	4	Deflate	OK	
+png_000278.png	PNG	68	45	24	Deflate	OK	
+png_000284.png	PNG	71	48	24	Deflate	OK	
+png_000290.png	PNG	74	51	4	Deflate	OK	
+png_000296.png	PNG	77	54	24	Deflate	OK	
+png_000302.png	PNG	80	57	24	Deflate	OK	
+png_000308.png	PNG	32	60	4	Deflate	OK	
+png_000314.png	PNG	35	24	24	Deflate	OK	
+png_000320.png	PNG	38	27	24	Deflate	OK	
+png_000326.png	PNG	41	30	4	Deflate	OK	
+png_000332.png	PNG	44	33	24	Deflate	OK	
+png_000338.png	PNG	47	36	24	Deflate	OK	
+png_000344.png	PNG	50	39	4	Deflate	OK	
+png_000350.png	PNG	53	42	24	Deflate	OK	
+png_000356.png	PNG	56	45	24	Deflate	OK	
+png_000362.png	PNG	59	48	4	Deflate	OK	
+png_000368.png	PNG	62	51	24	Deflate	OK	
+png_000374.png	PNG	65	54	24	Deflate	OK	
+png_000380.png	PNG	68	57	4	Deflate	OK	
+png_000386.png	PNG	71	60	24	Deflate	OK	
+png_000392.png	PNG	74	24	24	Deflate	OK	
+png_000398.png	PNG	77	27	4	Deflate	OK	
+png_000404.png	PNG	80	30	24	Deflate	OK	
+png_000410.png	PNG	32	33	24	Deflate	OK	
+png_000416.png	PNG	35	36	4	Deflate	OK	
+png_000422.png	PNG	38	39	24	Deflate	OK	
+png_000428.png	PNG	41	42	24	Deflate	OK	
+png_000434.png	PNG	44	45	4	Deflate	OK	
+png_000440.png	PNG	47	48	24	Deflate	OK	
+png_000446.png	PNG	50	51	24	Deflate	OK	
+png_000452.png	PNG	53	54	4	Deflate	OK	
+png_000458.png	PNG	56	57	24	Deflate	OK	
+png_000464.png	PNG	59	60	24	Deflate	OK	
+png_000470.png	PNG	62	24	4	Deflate	OK	
+png_000476.png	PNG	65	27	24	Deflate	OK	
+png_000482.png	PNG	68	30	24	Deflate	OK	
+png_000488.png	PNG	71	33	4	Deflate	OK	
+png_000494.png	PNG	74	36	24	Deflate	OK	
+png_000500.png	PNG	77	39	24	Deflate	OK	
+png_000506.png	PNG	80	42	4	Deflate	OK	
+png_000512.png	PNG	32	45	24	Deflate	OK	
+png_000518.png	PNG	35	48	24	Deflate	OK	
+png_000524.png	PNG	38	51	4	Deflate	OK	
+png_000530.png	PNG	41	54	24	Deflate	OK	
+png_000536.png	PNG	44	57	24	Deflate	OK	
+png_000542.png	PNG	47	60	4	Deflate	OK	
+png_000548.png	PNG	50	24	24	Deflate	OK	
+png_000554.png	PNG	53	27	24	Deflate	OK	
+png_000560.png	PNG	56	30	4	Deflate	OK	
+png_000566.png	PNG	59	33	24	Deflate	OK	
+png_000572.png	PNG	62	36	24	Deflate	OK	
+png_000578.png	PNG	65	39	4	Deflate	OK	
+png_000584.png	PNG	68	42	24	Deflate	OK	
+png_000590.png	PNG	71	45	24	Deflate	OK	
+png_000596.png	PNG	74	48	4	Deflate	OK	
+png_000602.png	PNG	32	24	4	Deflate	OK	
+png_000608.png	PNG	35	27	24	Deflate	OK	
+png_000614.png	PNG	38	30	24	Deflate	OK	
+png_000620.png	PNG	41	33	4	Deflate	OK	
+png_000626.png	PNG	44	36	24	Deflate	OK	
+png_000632.png	PNG	47	39	24	Deflate	OK	
+png_000638.png	PNG	50	42	4	Deflate	OK	
+png_000644.png	PNG	53	45	24	Deflate	OK	
+png_000650.png	PNG	56	48	24	Deflate	OK	
+png_000656.png	PNG	59	51	4	Deflate	OK	
+png_000662.png	PNG	62	54	24	Deflate	OK	
+png_000668.png	PNG	65	57	24	Deflate	OK	
+png_000674.png	PNG	68	60	4	Deflate	OK	
+png_000680.png	PNG	71	24	24	Deflate	OK	
+png_000686.png	PNG	74	27	24	Deflate	OK	
+png_000692.png	PNG	77	30	4	Deflate	OK	
+png_000698.png	PNG	80	33	24	Deflate	OK	
+png_000704.png	PNG	32	36	24	Deflate	OK	
+png_000710.png	PNG	35	39	4	Deflate	OK	
+png_000716.png	PNG	38	42	24	Deflate	OK	
+png_000722.png	PNG	41	45	24	Deflate	OK	
+png_000728.png	PNG	44	48	4	Deflate	OK	
+png_000734.png	PNG	47	51	24	Deflate	OK	
+png_000740.png	PNG	50	54	24	Deflate	OK	
+png_000746.png	PNG	53	57	4	Deflate	OK	
+png_000752.png	PNG	56	60	24	Deflate	OK	
+png_000758.png	PNG	59	24	24	Deflate	OK	
+png_000764.png	PNG	62	27	4	Deflate	OK	
+png_000770.png	PNG	65	30	24	Deflate	OK	
+png_000776.png	PNG	68	33	24	Deflate	OK	
+png_000782.png	PNG	71	36	4	Deflate	OK	
+png_000788.png	PNG	74	39	24	Deflate	OK	
+png_000794.png	PNG	77	42	24	Deflate	OK	
+png_000800.png	PNG	80	45	4	Deflate	OK	
+png_000806.png	PNG	32	48	24	Deflate	OK	
+png_000812.png	PNG	35	51	24	Deflate	OK	
+png_000818.png	PNG	38	54	4	Deflate	OK	
+png_000824.png	PNG	41	57	24	Deflate	OK	
+png_000830.png	PNG	44	60	24	Deflate	OK	
+png_000836.png	PNG	47	24	4	Deflate	OK	
+png_000842.png	PNG	50	27	24	Deflate	OK	
+png_000848.png	PNG	53	30	24	Deflate	OK	
+png_000854.png	PNG	56	33	4	Deflate	OK	
+png_000860.png	PNG	59	36	24	Deflate	OK	
+png_000866.png	PNG	62	39	24	Deflate	OK	
+png_000872.png	PNG	65	42	4	Deflate	OK	
+png_000878.png	PNG	68	45	24	Deflate	OK	
+png_000884.png	PNG	71	48	24	Deflate	OK	
+png_000890.png	PNG	74	51	4	Deflate	OK	
+png_000896.png	PNG	77	54	24	Deflate	OK	
+png_000902.png	PNG	80	57	24	Deflate	OK	
+png_000908.png	PNG	32	60	4	Deflate	OK	
+png_000914.png	PNG	35	24	24	Deflate	OK	
+png_000920.png	PNG	38	27	24	Deflate	OK	
+png_000926.png	PNG	41	30	4	Deflate	OK	
+png_000932.png	PNG	44	33	24	Deflate	OK	
+png_000938.png	PNG	47	36	24	Deflate	OK	
+png_000944.png	PNG	50	39	4	Deflate	OK	
+png_000950.png	PNG	53	42	24	Deflate	OK	
+png_000956.png	PNG	56	45	24	Deflate	OK	
+png_000962.png	PNG	59	48	4	Deflate	OK	
+png_000968.png	PNG	62	51	24	Deflate	OK	
+png_000974.png	PNG	65	54	24	Deflate	OK	
+png_000980.png	PNG	68	57	4	Deflate	OK	
+png_000986.png	PNG	71	60	24	Deflate	OK	
+png_000992.png	PNG	74	24	24	Deflate	OK	
+png_000998.png	PNG	77	27	4	Deflate	OK	
+tiff_000004.tif	TIFF	32	24	8	Без сжатия	OK	
+tiff_000010.tif	TIFF	35	27	24	LZW	OK	
+tiff_000016.tif	TIFF	38	30	24	PackBits	OK	
+tiff_000022.tif	TIFF	41	33	8	Без сжатия	OK	
+tiff_000028.tif	TIFF	44	36	24	LZW	OK	
+tiff_000034.tif	TIFF	47	39	24	PackBits	OK	
+tiff_000040.tif	TIFF	50	42	8	Без сжатия	OK	
+tiff_000046.tif	TIFF	53	45	24	LZW	OK	
+tiff_000052.tif	TIFF	56	48	24	PackBits	OK	
+tiff_000058.tif	TIFF	59	51	8	Без сжатия	OK	
+tiff_000064.tif	TIFF	62	54	24	LZW	OK	
+tiff_000070.tif	TIFF	65	57	24	PackBits	OK	
+tiff_000076.tif	TIFF	68	60	8	Без сжатия	OK	
+tiff_000082.tif	TIFF	71	24	24	LZW	OK	
+tiff_000088.tif	TIFF	74	27	24	PackBits	OK	
+tiff_000094.tif	TIFF	77	30	8	Без сжатия	OK	
+tiff_000100.tif	TIFF	80	33	24	LZW	OK	
+tiff_000106.tif	TIFF	32	36	24	PackBits	OK	
+tiff_000112.tif	TIFF	35	39	8	Без сжатия	OK	
+tiff_000118.tif	TIFF	38	42	24	LZW	OK	
+tiff_000124.tif	TIFF	41	45	24	PackBits	OK	
+tiff_000130.tif	TIFF	44	48	8	Без сжатия	OK	
+tiff_000136.tif	TIFF	47	51	24	LZW	OK	
+tiff_000142.tif	TIFF	50	54	24	PackBits	OK	
+tiff_000148.tif	TIFF	53	57	8	Без сжатия	OK	
+tiff_000154.tif	TIFF	56	60	24	LZW	OK	
+tiff_000160.tif	TIFF	59	24	24	PackBits	OK	
+tiff_000166.tif	TIFF	62	27	8	Без сжатия	OK	
+tiff_000172.tif	TIFF	65	30	24	LZW	OK	
+tiff_000178.tif	TIFF	68	33	24	PackBits	OK	
+tiff_000184.tif	TIFF	71	36	8	Без сжатия	OK	
+tiff_000190.tif	TIFF	74	39	24	LZW	OK	
+tiff_000196.tif	TIFF	77	42	24	PackBits	OK	
+tiff_000202.tif	TIFF	80	45	8	Без сжатия	OK	
+tiff_000208.tif	TIFF	32	48	24	LZW	OK	
+tiff_000214.tif	TIFF	35	51	24	PackBits	OK	
+tiff_000220.tif	TIFF	38	54	8	Без сжатия	OK	
+tiff_000226.tif	TIFF	41	57	24	LZW	OK	
+tiff_000232.tif	TIFF	44	60	24	PackBits	OK	
+tiff_000238.tif	TIFF	47	24	8	Без сжатия	OK	
+tiff_000244.tif	TIFF	50	27	24	LZW	OK	
+tiff_000250.tif	TIFF	53	30	24	PackBits	OK	
+tiff_000256.tif	TIFF	56	33	8	Без сжатия	OK	
+tiff_000262.tif	TIFF	59	36	24	LZW	OK	
+tiff_000268.tif	TIFF	62	39	24	PackBits	OK	
+tiff_000274.tif	TIFF	65	42	8	Без сжатия	OK	
+tiff_000280.tif	TIFF	68	45	24	LZW	OK	
+tiff_000286.tif	TIFF	71	48	24	PackBits	OK	
+tiff_000292.tif	TIFF	74	51	8	Без сжатия	OK	
+tiff_000298.tif	TIFF	77	54	24	LZW	OK	
+tiff_000304.tif	TIFF	80	57	24	PackBits	OK	
+tiff_000310.tif	TIFF	32	60	8	Без сжатия	OK	
+tiff_000316.tif	TIFF	35	24	24	LZW	OK	
+tiff_000322.tif	TIFF	38	27	24	PackBits	OK	
+tiff_000328.tif	TIFF	41	30	8	Без сжатия	OK	
+tiff_000334.tif	TIFF	44	33	24	LZW	OK	
+tiff_000340.tif	TIFF	47	36	24	PackBits	OK	
+tiff_000346.tif	TIFF	50	39	8	Без сжатия	OK	
+tiff_000352.tif	TIFF	53	42	24	LZW	OK	
+tiff_000358.tif	TIFF	56	45	24	PackBits	OK	
+tiff_000364.tif	TIFF	59	48	8	Без сжатия	OK	
+tiff_000370.tif	TIFF	62	51	24	LZW	OK	
+tiff_000376.tif	TIFF	65	54	24	PackBits	OK	
+tiff_000382.tif	TIFF	68	57	8	Без сжатия	OK	
+tiff_000388.tif	TIFF	71	60	24	LZW	OK	
+tiff_000394.tif	TIFF	74	24	24	PackBits	OK	
+tiff_000400.tif	TIFF	77	27	8	Без сжатия	OK	
+tiff_000406.tif	TIFF	80	30	24	LZW	OK	
+tiff_000412.tif	TIFF	32	33	24	PackBits	OK	
+tiff_000418.tif	TIFF	35	36	8	Без сжатия	OK	
+tiff_000424.tif	TIFF	38	39	24	LZW	OK	
+tiff_000430.tif	TIFF	41	42	24	PackBits	OK	
+tiff_000436.tif	TIFF	44	45	8	Без сжатия	OK	
+tiff_000442.tif	TIFF	47	48	24	LZW	OK	
+tiff_000448.tif	TIFF	50	51	24	PackBits	OK	
+tiff_000454.tif	TIFF	53	54	8	Без сжатия	OK	
+tiff_000460.tif	TIFF	56	57	24	LZW	OK	
+tiff_000466.tif	TIFF	59	60	24	PackBits	OK	
+tiff_000472.tif	TIFF	62	24	8	Без сжатия	OK	
+tiff_000478.tif	TIFF	65	27	24	LZW	OK	
+tiff_000484.tif	TIFF	68	30	24	PackBits	OK	
+tiff_000490.tif	TIFF	71	33	8	Без сжатия	OK	
+tiff_000496.tif	TIFF	74	36	24	LZW	OK	
+tiff_000502.tif	TIFF	77	39	24	PackBits	OK	
+tiff_000508.tif	TIFF	80	42	8	Без сжатия	OK	
+tiff_000514.tif	TIFF	32	45	24	LZW	OK	
+tiff_000520.tif	TIFF	35	48	24	PackBits	OK	
+tiff_000526.tif	TIFF	38	51	8	Без сжатия	OK	
+tiff_000532.tif	TIFF	41	54	24	LZW	OK	
+tiff_000538.tif	TIFF	44	57	24	PackBits	OK	
+tiff_000544.tif	TIFF	47	60	8	Без сжатия	OK	
+tiff_000550.tif	TIFF	50	24	24	LZW	OK	
+tiff_000556.tif	TIFF	53	27	24	PackBits	OK	
+tiff_000562.tif	TIFF	56	30	8	Без сжатия	OK	
+tiff_000568.tif	TIFF	59	33	24	LZW	OK	
+tiff_000574.tif	TIFF	62	36	24	PackBits	OK	
+tiff_000580.tif	TIFF	65	39	8	Без сжатия	OK	
+tiff_000586.tif	TIFF	68	42	24	LZW	OK	
+tiff_000592.tif	TIFF	71	45	24	PackBits	OK	
+tiff_000598.tif	TIFF	74	48	8	Без сжатия	OK	
+tiff_000604.tif	TIFF	32	24	8	Без сжатия	OK	
+tiff_000610.tif	TIFF	35	27	24	LZW	OK	
+tiff_000616.tif	TIFF	38	30	24	PackBits	OK	
+tiff_000622.tif	TIFF	41	33	8	Без сжатия	OK	
+tiff_000628.tif	TIFF	44	36	24	LZW	OK	
+tiff_000634.tif	TIFF	47	39	24	PackBits	OK	
+tiff_000640.tif	TIFF	50	42	8	Без сжатия	OK	
+tiff_000646.tif	TIFF	53	45	24	LZW	OK	
+tiff_000652.tif	TIFF	56	48	24	PackBits	OK	
+tiff_000658.tif	TIFF	59	51	8	Без сжатия	OK	
+tiff_000664.tif	TIFF	62	54	24	LZW	OK	
+tiff_000670.tif	TIFF	65	57	24	PackBits	OK	
+tiff_000676.tif	TIFF	68	60	8	Без сжатия	OK	
+tiff_000682.tif	TIFF	71	24	24	LZW	OK	
+tiff_000688.tif	TIFF	74	27	24	PackBits	OK	
+tiff_000694.tif	TIFF	77	30	8	Без сжатия	OK	
+tiff_000700.tif	TIFF	80	33	24	LZW	OK	
+tiff_000706.tif	TIFF	32	36	24	PackBits	OK	
+tiff_000712.tif	TIFF	35	39	8	Без сжатия	OK	
+tiff_000718.tif	TIFF	38	42	24	LZW	OK	
+tiff_000724.tif	TIFF	41	45	24	PackBits	OK	
+tiff_000730.tif	TIFF	44	48	8	Без сжатия	OK	
+tiff_000736.tif	TIFF	47	51	24	LZW	OK	
+tiff_000742.tif	TIFF	50	54	24	PackBits	OK	
+tiff_000748.tif	TIFF	53	57	8	Без сжатия	OK	
+tiff_000754.tif	TIFF	56	60	24	LZW	OK	
+tiff_000760.tif	TIFF	59	24	24	PackBits	OK	
+tiff_000766.tif	TIFF	62	27	8	Без сжатия	OK	
+tiff_000772.tif	TIFF	65	30	24	LZW	OK	
+tiff_000778.tif	TIFF	68	33	24	PackBits	OK	
+tiff_000784.tif	TIFF	71	36	8	Без сжатия	OK	
+tiff_000790.tif	TIFF	74	39	24	LZW	OK	
+tiff_000796.tif	TIFF	77	42	24	PackBits	OK	
+tiff_000802.tif	TIFF	80	45	8	Без сжатия	OK	
+tiff_000808.tif	TIFF	32	48	24	LZW	OK	
+tiff_000814.tif	TIFF	35	51	24	PackBits	OK	
+tiff_000820.tif	TIFF	38	54	8	Без сжатия	OK	
+tiff_000826.tif	TIFF	41	57	24	LZW	OK	
+tiff_000832.tif	TIFF	44	60	24	PackBits	OK	
+tiff_000838.tif	TIFF	47	24	8	Без сжатия	OK	
+tiff_000844.tif	TIFF	50	27	24	LZW	OK	
+tiff_000850.tif	TIFF	53	30	24	PackBits	OK	
+tiff_000856.tif	TIFF	56	33	8	Без сжатия	OK	
+tiff_000862.tif	TIFF	59	36	24	LZW	OK	
+tiff_000868.tif	TIFF	62	39	24	PackBits	OK	
+tiff_000874.tif	TIFF	65	42	8	Без сжатия	OK	
+tiff_000880.tif	TIFF	68	45	24	LZW	OK	
+tiff_000886.tif	TIFF	71	48	24	PackBits	OK	
+tiff_000892.tif	TIFF	74	51	8	Без сжатия	OK	
+tiff_000898.tif	TIFF	77	54	24	LZW	OK	
+tiff_000904.tif	TIFF	80	57	24	PackBits	OK	
+tiff_000910.tif	TIFF	32	60	8	Без сжатия	OK	
+tiff_000916.tif	TIFF	35	24	24	LZW	OK	
+tiff_000922.tif	TIFF	38	27	24	PackBits	OK	
+tiff_000928.tif	TIFF	41	30	8	Без сжатия	OK	
+tiff_000934.tif	TIFF	44	33	24	LZW	OK	
+tiff_000940.tif	TIFF	47	36	24	PackBits	OK	
+tiff_000946.tif	TIFF	50	39	8	Без сжатия	OK	
+tiff_000952.tif	TIFF	53	42	24	LZW	OK	
+tiff_000958.tif	TIFF	56	45	24	PackBits	OK	
+tiff_000964.tif	TIFF	59	48	8	Без сжатия	OK	
+tiff_000970.tif	TIFF	62	51	24	LZW	OK	
+tiff_000976.tif	TIFF	65	54	24	PackBits	OK	
+tiff_000982.tif	TIFF	68	57	8	Без сжатия	OK	
+tiff_000988.tif	TIFF	71	60	24	LZW	OK	
+tiff_000994.tif	TIFF	74	24	24	PackBits	OK	
+tiff_001000.tif	TIFF	77	27	8	Без сжатия	OK	
